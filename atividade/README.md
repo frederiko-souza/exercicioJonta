@@ -1,7 +1,7 @@
 # Atividade Android - Home, Second e Third
 
-**Nome:** SEU NOME AQUI
-**Turma:** SUA TURMA AQUI
+**Nome:** Freddeiko de Jesus Souza
+**Turma:** G101662
 
 App em Java com três telas que compara duas formas de devolver dados à Home:
 
